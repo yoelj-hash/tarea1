@@ -1,0 +1,46 @@
+*{ padding: 0px; margin: 0px; border: 0px;
+
+}
+.caja1{
+    background-color: aqua;
+    padding: 10px;
+    margin: 10px;
+
+}
+.caja2{
+    background-color: blanchedalmond;
+    padding: 10px;
+    margin: 10px;
+
+}
+.caja3{
+    background-color: blueviolet;
+    padding: 10px;
+    margin: 10px;
+
+}
+.caja1-1{
+    background-color: aquamarine;
+    padding: 15px;
+
+}
+.hijo{
+    background-color: brown;
+    padding: 5px;
+}
+.nieto{
+    background-color:greenyellow;
+    padding: 5px;
+}
+.bisnieto{
+    background-color:wheat;
+    padding:5px;
+}
+.primo{
+    background-color: yellow;
+    padding:5px;
+}
+.tio{
+    background-color:aqua;
+    padding:5px;
+}
